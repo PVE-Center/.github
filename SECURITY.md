@@ -6,10 +6,10 @@
 
 Instead, report security issues privately through GitHub Security Advisories on the affected repository:
 
-- **Server & Embedded Web UI**: [Report a vulnerability in `pve-panel`](https://github.com/Fairy-Jeux/pve-panel/security/advisories/new)
-- **Apple Native Apps**: [Report a vulnerability in `pve-center-apple`](https://github.com/Fairy-Jeux/pve-center-apple/security/advisories/new)
-- **Desktop & Android Clients**: [Report a vulnerability in `pve-center-clients`](https://github.com/Fairy-Jeux/pve-center-clients/security/advisories/new)
-- **Docs Portal**: [Report a vulnerability in `pve-center-website`](https://github.com/Fairy-Jeux/pve-center-website/security/advisories/new)
+- **Server & Embedded Web UI**: [Report a vulnerability in `pve-panel`](https://github.com/PVE-Center/pve-panel/security/advisories/new)
+- **Apple Native Apps**: [Report a vulnerability in `pve-center-apple`](https://github.com/PVE-Center/pve-center-apple/security/advisories/new)
+- **Desktop & Android Clients**: [Report a vulnerability in `pve-center-clients`](https://github.com/PVE-Center/pve-center-clients/security/advisories/new)
+- **Docs Portal**: [Report a vulnerability in `pve-center-website`](https://github.com/PVE-Center/pve-center-website/security/advisories/new)
 
 Please include:
 

@@ -22,7 +22,7 @@
 In GitHub, a repository named `.github` inside an organization or user account acts as the **organization-wide meta-repository**:
 
 1. **Organization Overview Page ([`profile/README.md`](profile/README.md) & [`profile/README.fr.md`](profile/README.fr.md))**
-   - GitHub automatically renders [`profile/README.md`](profile/README.md) as the landing README on the Organization Overview tab (`https://github.com/Fairy-Jeux`).
+   - GitHub automatically renders [`profile/README.md`](profile/README.md) as the landing README on the Organization Overview tab (`https://github.com/PVE-Center`).
    - Uses `<picture>` media queries to switch seamlessly between [`branding/SVG/banner-logo-solid.svg`](branding/SVG/banner-logo-solid.svg) (dark mode) and [`branding/SVG/banner-logo-light.svg`](branding/SVG/banner-logo-light.svg) (light mode).
 2. **Organization-Wide Community Health Files**
    - Any repository under the organization without its own override inherits default health files and templates from this repository:
@@ -46,11 +46,11 @@ In GitHub, a repository named `.github` inside an organization or user account a
 
 | Local Directory | GitHub Repository | Description |
 |---|---|---|
-| `../pve-panel` | [`Fairy-Jeux/pve-panel`](https://github.com/Fairy-Jeux/pve-panel) | FastAPI server, SQLite WAL `AlertEngine`, embedded React 19 Web UI, Docker & `install.sh` |
-| `../pve-center-apple` | [`Fairy-Jeux/pve-center-apple`](https://github.com/Fairy-Jeux/pve-center-apple) | Native Swift 6 / SwiftUI apps for iOS, iPadOS, macOS, and tvOS |
-| `../pve-center-clients` | [`Fairy-Jeux/pve-center-clients`](https://github.com/Fairy-Jeux/pve-center-clients) | Tauri v2 (Windows / Linux) & Capacitor 8 (Android) clients |
-| `../pve-center-website` | [`Fairy-Jeux/pve-center-website`](https://github.com/Fairy-Jeux/pve-center-website) | VitePress showcase landing page & bilingual EN / FR documentation portal |
-| `.` (`pve-center-.github`) | [`Fairy-Jeux/.github`](https://github.com/Fairy-Jeux/.github) | This organization profile, SVG branding & default community health repository |
+| `../pve-panel` | [`PVE-Center/pve-panel`](https://github.com/PVE-Center/pve-panel) | FastAPI server, SQLite WAL `AlertEngine`, embedded React 19 Web UI, Docker & `install.sh` |
+| `../pve-center-apple` | [`PVE-Center/pve-center-apple`](https://github.com/PVE-Center/pve-center-apple) | Native Swift 6 / SwiftUI apps for iOS, iPadOS, macOS, and tvOS |
+| `../pve-center-clients` | [`PVE-Center/pve-center-clients`](https://github.com/PVE-Center/pve-center-clients) | Tauri v2 (Windows / Linux) & Capacitor 8 (Android) clients |
+| `../pve-center-website` | [`PVE-Center/pve-center-website`](https://github.com/PVE-Center/pve-center-website) | VitePress showcase landing page & bilingual EN / FR documentation portal |
+| `.` (`pve-center-.github`) | [`PVE-Center/.github`](https://github.com/PVE-Center/.github) | This organization profile, SVG branding & default community health repository |
 
 ---
 
@@ -58,7 +58,7 @@ In GitHub, a repository named `.github` inside an organization or user account a
 
 ### 1. Create the `.github` Repository on GitHub
 
-Push this directory (`pve-center-.github`) as a **public** repository named `.github` under your GitHub Organization (for example `https://github.com/Fairy-Jeux/.github`). GitHub only renders `profile/README.md` on the public Organization Overview when the `.github` repository is **public** and has a `README.md` inside `profile/`.
+Push this directory (`pve-center-.github`) as a **public** repository named `.github` under your GitHub Organization (for example `https://github.com/PVE-Center/.github`). GitHub only renders `profile/README.md` on the public Organization Overview when the `.github` repository is **public** and has a `README.md` inside `profile/`.
 
 ### 2. Set the Organization Avatar (`branding/SVG/icon-logo.svg`)
 
@@ -82,14 +82,11 @@ To display the green **Verified** domain badge on your GitHub Organization profi
 
 ```bash
 # Preview actions safely without modifying files, remotes, or pushing
-./scripts/push-all-repos.sh --dry-run Fairy-Jeux
-
-# Preview migrating all URLs & remotes to a new GitHub Organization
-./scripts/push-all-repos.sh --dry-run pve-center
+./scripts/push-all-repos.sh --dry-run PVE-Center
 
 # Create missing repos via GitHub REST API (optional) and push all 5 repos to main
 export GITHUB_TOKEN="ghp_..."
-./scripts/push-all-repos.sh Fairy-Jeux
+./scripts/push-all-repos.sh PVE-Center
 ```
 
 See `./scripts/push-all-repos.sh --help` for all options (`--dry-run`, `--ssh`, `--private`).

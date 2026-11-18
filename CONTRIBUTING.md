@@ -1,16 +1,16 @@
 # Contributing to PVE Command Center
 
-Thank you for helping improve the **PVE Command Center** ecosystem! These organization-wide guidelines apply across all repositories under [`Fairy-Jeux`](https://github.com/Fairy-Jeux), and individual repositories may include additional build or test commands.
+Thank you for helping improve the **PVE Command Center** ecosystem! These organization-wide guidelines apply across all repositories under [`PVE-Center`](https://github.com/PVE-Center), and individual repositories may include additional build or test commands.
 
 ## Choose the Right Repository
 
 | Repository | Scope & Ownership |
 |---|---|
-| [`Fairy-Jeux/pve-panel`](https://github.com/Fairy-Jeux/pve-panel) | FastAPI backend, SQLite WAL `AlertEngine`, DualAuth middleware, embedded React 19 Web UI, Dockerfile, `install.sh` |
-| [`Fairy-Jeux/pve-center-apple`](https://github.com/Fairy-Jeux/pve-center-apple) | Native Swift 6 / SwiftUI clients for iOS, iPadOS, macOS, and tvOS |
-| [`Fairy-Jeux/pve-center-clients`](https://github.com/Fairy-Jeux/pve-center-clients) | Cross-platform desktop (Windows / Linux via Tauri v2) and Android (Capacitor 8) clients |
-| [`Fairy-Jeux/pve-center-website`](https://github.com/Fairy-Jeux/pve-center-website) | Official VitePress landing page, download hub, and EN / FR documentation portal |
-| [`Fairy-Jeux/.github`](https://github.com/Fairy-Jeux/.github) | Organization overview profile (`profile/`), SVG vector branding (`branding/SVG/`), and default health files |
+| [`PVE-Center/pve-panel`](https://github.com/PVE-Center/pve-panel) | FastAPI backend, SQLite WAL `AlertEngine`, DualAuth middleware, embedded React 19 Web UI, Dockerfile, `install.sh` |
+| [`PVE-Center/pve-center-apple`](https://github.com/PVE-Center/pve-center-apple) | Native Swift 6 / SwiftUI clients for iOS, iPadOS, macOS, and tvOS |
+| [`PVE-Center/pve-center-clients`](https://github.com/PVE-Center/pve-center-clients) | Cross-platform desktop (Windows / Linux via Tauri v2) and Android (Capacitor 8) clients |
+| [`PVE-Center/pve-center-website`](https://github.com/PVE-Center/pve-center-website) | Official VitePress landing page, download hub, and EN / FR documentation portal |
+| [`PVE-Center/.github`](https://github.com/PVE-Center/.github) | Organization overview profile (`profile/`), SVG vector branding (`branding/SVG/`), and default health files |
 
 ## Pull Request Guidelines
 
