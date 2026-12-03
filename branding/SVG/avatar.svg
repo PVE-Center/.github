@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="PVE Center icon">
+  <title>PVE Center icon</title>
+  <rect x="0" y="0" width="512" height="512" fill="#3B76FF"/>
+  <rect x="139.84" y="150.4" width="232.32" height="58.08" rx="29.04" fill="#FFFFFF"/>
+  <rect x="139.84" y="226.96" width="232.32" height="58.08" rx="29.04" fill="#FFFFFF"/>
+  <rect x="139.84" y="303.52" width="142.56" height="58.08" rx="29.04" fill="#FFFFFF"/>
+  <circle cx="343.12" cy="332.56" r="29.04" fill="#46E08A"/>
+</svg>

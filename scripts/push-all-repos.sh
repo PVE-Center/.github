@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Bootstrap remotes, rewrite organization owner URLs, optionally create GitHub repos,
-# and push all 5 PVE Command Center repositories to `main`.
+# and push all 5 PVE Center repositories to `main`.
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -25,10 +25,10 @@ REMOTE_REPOS=(
 
 REPO_DESCRIPTIONS=(
   "Real-time Proxmox VE cockpit, SMART/MergerFS storage monitor, homelab hub, and multi-channel AlertEngine (FastAPI + React 19)"
-  "Native Swift 6 & SwiftUI client for iOS, iPadOS, macOS, and Apple TV (tvOS) with Liquid Glass UI"
-  "Cross-platform desktop (Windows & Linux via Tauri v2) and Android (Capacitor 8) clients for PVE Command Center"
-  "Official VitePress landing page, platform download hub, and bilingual EN/FR documentation portal for PVE Command Center"
-  "GitHub Organization profile, vector branding assets, and community health defaults for PVE Command Center"
+  "Native Swift 6 & SwiftUI client for iOS, iPadOS, macOS, and Apple TV (tvOS)"
+  "Cross-platform desktop (Windows & Linux via Tauri v2) and Android (Capacitor 8) clients for PVE Center"
+  "Official VitePress landing page, platform download hub, and bilingual EN/FR documentation portal for PVE Center"
+  "GitHub Organization profile, vector branding assets, and community health defaults for PVE Center"
 )
 
 DRY_RUN=0
@@ -41,7 +41,7 @@ usage() {
 Usage: push-all-repos.sh [OPTIONS] <github_owner>
 
 Synchronizes GitHub owner URLs, configures `origin` remotes across all 5 peer
-PVE Command Center repositories, optionally creates missing repositories via
+PVE Center repositories, optionally creates missing repositories via
 the GitHub REST API when GITHUB_TOKEN is exported, and pushes `main`.
 
 Peer directories expected under the workspace parent:

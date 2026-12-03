@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting an issue in **PVE Command Center (`.github`)**!
+        Thanks for reporting an issue in **PVE Center (`.github`)**!
         For server, Apple client, desktop/Android client, or website issues, please use the repository links in `config.yml`.
   - type: dropdown
     id: component
