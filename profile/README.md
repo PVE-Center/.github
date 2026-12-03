@@ -4,7 +4,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="../branding/SVG/banner-logo-solid.svg" />
       <source media="(prefers-color-scheme: light)" srcset="../branding/SVG/banner-logo-light.svg" />
-      <img alt="PVE Center — Proxmox VE & homelab monitoring" src="../branding/SVG/banner-logo-solid.svg" width="100%" />
+      <img alt="PVE Center — Proxmox VE & homelab monitoring" src="../branding/SVG/banner-logo-solid-fr.svg" width="100%" />
     </picture>
   </a>
 
