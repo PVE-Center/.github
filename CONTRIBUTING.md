@@ -1,6 +1,6 @@
-# Contributing to PVE Command Center
+# Contributing to PVE Center
 
-Thank you for helping improve the **PVE Command Center** ecosystem! These organization-wide guidelines apply across all repositories under [`PVE-Center`](https://github.com/PVE-Center), and individual repositories may include additional build or test commands.
+Thank you for helping improve the **PVE Center** ecosystem! These organization-wide guidelines apply across all repositories under [`PVE-Center`](https://github.com/PVE-Center), and individual repositories may include additional build or test commands.
 
 ## Choose the Right Repository
 

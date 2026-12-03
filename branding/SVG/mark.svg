@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="PVE Center mark">
+  <title>PVE Center mark</title>
+  <rect x="10" y="12" width="44" height="11" rx="5.5" fill="#3B76FF"/>
+  <rect x="10" y="26.5" width="44" height="11" rx="5.5" fill="#3B76FF"/>
+  <rect x="10" y="41" width="27" height="11" rx="5.5" fill="#3B76FF"/>
+  <circle cx="48.5" cy="46.5" r="5.5" fill="#46E08A"/>
+</svg>

@@ -1,6 +1,6 @@
 # Getting Support
 
-Need help deploying or configuring **PVE Command Center**? Start with the official documentation and route questions to the right repository so maintainers can help quickly.
+Need help deploying or configuring **PVE Center**? Start with the official documentation and route questions to the right repository so maintainers can help quickly.
 
 ## Documentation Portal
 
