@@ -2,9 +2,9 @@
 
   <a href="https://github.com/PVE-Center/pve-center-website">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="../branding/SVG/banner-logo-solid.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="../branding/SVG/banner-logo-light.svg" />
-      <img alt="PVE Center — Proxmox VE & homelab monitoring" src="../branding/SVG/banner-logo-solid-fr.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="../branding/SVG/banner-logo-solid-fr.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="../branding/SVG/banner-logo-light-fr.svg" />
+      <img alt="PVE Center — Écosystème de supervision Homelab & Proxmox VE" src="../branding/SVG/banner-logo-solid-fr.svg" width="100%" />
     </picture>
   </a>
 
